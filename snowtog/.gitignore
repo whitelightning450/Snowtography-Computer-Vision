@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+# Data (not distributed with the code)
+photos/
+labels.csv
+pretrained/
+
+# Run artifacts
+output/
+model/
+figures/

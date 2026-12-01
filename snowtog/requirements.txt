@@ -1,0 +1,7 @@
+# Install torch/torchvision first for your hardware (see README), then: pip install -r requirements.txt
+torch
+torchvision
+timm
+pandas
+safetensors
+huggingface_hub
