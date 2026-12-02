@@ -1,0 +1,18 @@
+# conda env create -f environment.yml   then   conda activate snowtog
+# torch/torchvision are pinned so pip takes the CUDA build from the PyTorch index instead of a newer
+# CPU-only build from PyPI. cu130 needs an NVIDIA driver that supports CUDA 13 (check `nvidia-smi`);
+# on older drivers change cu130 to cu128 or cu126. Use .../whl/cpu for CPU-only machines.
+name: snowtog
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu130
+      - torch==2.14.1
+      - torchvision==0.29.1
+      - timm
+      - pandas
+      - safetensors
+      - huggingface_hub
